@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\metro.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\metro.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\metroEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.editorconfig" />
+    <None Include="..\..\.vsconfig" />
+    <None Include="..\..\shadertoolsconfig.json" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Plugins">
+      <UniqueIdentifier>{BB38096A-B391-30DC-A0D4-4F3EA6B44507}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\VisualStudioTools">
+      <UniqueIdentifier>{41769F9C-1A97-316F-BB54-C3A5E5B67BD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\VisualStudioTools\Source">
+      <UniqueIdentifier>{1D6F83A9-DB28-3ED2-9726-5CBD49662E2A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper">
+      <UniqueIdentifier>{DA293EF3-DE5E-3E0C-8AB9-5D9B37A141A4}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper\VisualStudioBlueprintDebuggerHelper.Build.cs">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper</Filter>
+    </None>
+    <Filter Include="Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper\Private">
+      <UniqueIdentifier>{D4B7A11D-48EF-383A-B625-62F4B65D3FD8}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper\Private\VisualStudioBlueprintDebuggerHelperModule.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper\Private\VisualStudioBlueprintDebuggerHelperModule.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioBlueprintDebuggerHelper\Private</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\VisualStudioTools\VisualStudioTools.uplugin">
+      <Filter>Plugins\VisualStudioTools</Filter>
+    </None>
+    <Filter Include="Plugins\VisualStudioTools\Config">
+      <UniqueIdentifier>{CB5E8725-3658-331E-9E61-542E2997D7C5}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\VisualStudioTools\Config\FilterPlugin.ini">
+      <Filter>Plugins\VisualStudioTools\Config</Filter>
+    </None>
+    <Filter Include="Plugins\VisualStudioTools\Source\VisualStudioTools">
+      <UniqueIdentifier>{E48AC123-3582-39B0-901B-970708A27A9A}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\VisualStudioTools.Build.cs">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools</Filter>
+    </None>
+    <Filter Include="Plugins\VisualStudioTools\Source\VisualStudioTools\Private">
+      <UniqueIdentifier>{75F6F5BA-F8E5-3E94-8434-FA6DC9ABBA70}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\BlueprintAssetHelper.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\BlueprintAssetHelpers.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\BlueprintReferencesCommandlet.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\BlueprintReferencesCommandlet.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\FSmartBSTR.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioTools.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioToolsBlueprintBreakpointExtension.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioToolsBlueprintBreakpointExtension.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioToolsCommandlet.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioToolsCommandlet.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioToolsCommandletBase.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VisualStudioToolsCommandletBase.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VSServerCommandlet.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VSServerCommandlet.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VSTestAdapterCommandlet.cpp">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Private\VSTestAdapterCommandlet.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Private</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\VisualStudioTools\Source\VisualStudioTools\Public">
+      <UniqueIdentifier>{333EB5AC-492F-3ED7-9C7F-15701C1818EC}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\VisualStudioTools\Source\VisualStudioTools\Public\VisualStudioTools.h">
+      <Filter>Plugins\VisualStudioTools\Source\VisualStudioTools\Public</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro">
+      <UniqueIdentifier>{D0F82C63-DC46-3C68-A8FF-0555277A13E8}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\metro\metro.Build.cs">
+      <Filter>Source\metro</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\metro\metro.cpp">
+      <Filter>Source\metro</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\metro.h">
+      <Filter>Source\metro</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\metroCharacter.cpp">
+      <Filter>Source\metro</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\metroCharacter.h">
+      <Filter>Source\metro</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\metroGameMode.cpp">
+      <Filter>Source\metro</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\metroGameMode.h">
+      <Filter>Source\metro</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\metroPlayerController.cpp">
+      <Filter>Source\metro</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\metroPlayerController.h">
+      <Filter>Source\metro</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Mychar.cpp">
+      <Filter>Source\metro</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Mychar.h">
+      <Filter>Source\metro</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro\Variant_Combat">
+      <UniqueIdentifier>{3E4DEAB2-690D-3B4F-9A29-ED83E8B1E015}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AnimNotify_CheckCombo.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatActivatable.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatActivatable.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatActivationVolume.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatActivationVolume.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatAttacker.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatAttacker.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatCheckpointVolume.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatCheckpointVolume.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatDamageable.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatDamageable.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatDamageableBox.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatDamageableBox.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatDummy.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatDummy.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatLavaFloor.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatLavaFloor.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatLifeBar.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatLifeBar.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\metro\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro\Variant_Combat\AI">
+      <UniqueIdentifier>{A1D59441-ABB9-3388-8852-C65C97459345}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\metro\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro\Variant_Platforming">
+      <UniqueIdentifier>{6CECA480-4856-3A21-A822-EFDA21982F50}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\metro\Variant_Platforming\AnimNotify_EndDash.cpp">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Platforming\AnimNotify_EndDash.h">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\metro\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro\Variant_SideScrolling">
+      <UniqueIdentifier>{1484F6D5-B468-375C-A4A2-713F2A0C2051}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingCPP.Build.cs">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingInteractable.cpp">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingInteractable.h">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingUI.cpp">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\SideScrollingUI.h">
+      <Filter>Source\metro\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{0F9E3FDA-2F91-3EBB-880A-23D5A1626395}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\metro\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\metro\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\metro\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\metro\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{15CC97B8-615F-3AC8-A8A0-E48258BF75C1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\metro\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\metro\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

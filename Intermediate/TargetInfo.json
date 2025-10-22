@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "metro",
+			"Path": "..\\Source\\metro.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "metroEditor",
+			"Path": "..\\Source\\metroEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
